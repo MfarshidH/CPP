@@ -15,7 +15,7 @@
 🎨 Project Previews & Source Code
 
 <img src="https://raw.githubusercontent.com/MfarshidH/Project-Images/main/Personal-Introduction(CPP).png" width="190">
-<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Personal-Introduction</sub>
+<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Personal-Introduction</sub>
 
 <div align="center">
 
